@@ -1,9 +1,9 @@
 {
   "schema_name": "suxing_tx_index",
   "version": "1.0",
-  "generated_at": "2026-11-02T08:05:50.964212",
+  "generated_at": "2026-12-07T03:47:22.543921",
   "source": "archive/*.md",
-  "total_count": 504,
+  "total_count": 505,
   "items": [
     {
       "tx_id": "TX-20260104111331",
@@ -12622,6 +12622,38 @@
       "meta_description": "一天大人在這則天訊文中指出，外在世界與生活條件雖會影響處境，而心境決定生命的感受、回應與前行。",
       "file_name": "TX-20261102092713.md",
       "github_path": "archive/TX-20261102092713.md",
+      "content_status": "published",
+      "visibility": "public",
+      "topic_family": "",
+      "semantic_cluster": []
+    },
+    {
+      "tx_id": "TX-20261204152148",
+      "subject": "引路而不控路，助人而不主宰，尊重選擇，順隨生命。",
+      "show_time": "2026-12-04T15:21:48+08:00",
+      "category": "愛自己・愛地球・愛眾生",
+      "tags": [
+        "一天大人",
+        "太素天尊",
+        "天訊文",
+        "素行",
+        "慈悲",
+        "尊重生命",
+        "選擇",
+        "三愛"
+      ],
+      "keywords": [
+        "引路而不控路，助人而不主宰",
+        "尊重生命的自主",
+        "真正的慈悲",
+        "選擇的自由",
+        "順隨生命"
+      ],
+      "publish_status": "已發布",
+      "related_ids": [],
+      "meta_description": "一天大人在這則天訊文中指出，真正的慈悲、智慧與愛，是尊重生命的自主與選擇的自由；可以引路、可以相助，卻不控制、不主宰。",
+      "file_name": "TX-20261204152148.md",
+      "github_path": "archive/TX-20261204152148.md",
       "content_status": "published",
       "visibility": "public",
       "topic_family": "",
