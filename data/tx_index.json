@@ -1,9 +1,9 @@
 {
   "schema_name": "suxing_tx_index",
   "version": "1.0",
-  "generated_at": "2026-12-08T00:47:31.734057",
+  "generated_at": "2026-12-08T01:58:38.140094",
   "source": "archive/*.md",
-  "total_count": 505,
+  "total_count": 506,
   "items": [
     {
       "tx_id": "TX-20260104111331",
@@ -12623,6 +12623,40 @@
       "file_name": "TX-20261102092713.md",
       "github_path": "archive/TX-20261102092713.md",
       "content_status": "published",
+      "visibility": "public",
+      "topic_family": "",
+      "semantic_cluster": []
+    },
+    {
+      "tx_id": "TX-20261201110613",
+      "subject": "破強立基・太素化生",
+      "show_time": "2026-12-01T11:06:13+08:00",
+      "category": "修行與覺醒",
+      "tags": [
+        "一天大人",
+        "太素天尊",
+        "天訊文",
+        "素行",
+        "年末寄語",
+        "新年展望",
+        "破強立基",
+        "太素化生",
+        "AI 時代",
+        "三愛"
+      ],
+      "keywords": [
+        "破強立基・太素化生",
+        "破而後強，強而能化，化而後生，生而無限",
+        "破而不亂，強而不執",
+        "把效率交給工具，把判斷留給心",
+        "化而不失，生而無限"
+      ],
+      "publish_status": "待發布",
+      "related_ids": [],
+      "meta_description": "一天大人 2026 年末寄語以「破、強、化、生」四字，與素行者走過變動的 2026、迎向 AI 與人形機器人加速發展的 2027；強調破立基、強化己、化超越、生無限。",
+      "file_name": "TX-20261201110613.md",
+      "github_path": "archive/TX-20261201110613.md",
+      "content_status": "publish_ready",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
