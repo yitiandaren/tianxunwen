@@ -1,7 +1,7 @@
 {
   "schema_name": "suxing_tx_index",
   "version": "1.0",
-  "generated_at": "2026-12-14T14:03:41.947934",
+  "generated_at": "2026-12-14T14:06:45.633311",
   "source": "archive/*.md",
   "total_count": 549,
   "items": [
@@ -11938,7 +11938,7 @@
       "meta_description": "真愛的力量（一天大人天訊文，現世時間 20261007121731）",
       "file_name": "TX-20261007121731.md",
       "github_path": "archive/TX-20261007121731.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -11962,7 +11962,7 @@
       "meta_description": "不被人掌控，自在走人生（一天大人天訊文，現世時間 20261008105108）",
       "file_name": "TX-20261008105108.md",
       "github_path": "archive/TX-20261008105108.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -11986,7 +11986,7 @@
       "meta_description": "當一個人必須不斷維護自己所擁有的東西，他可能早已從擁有者，變成被擁有之物所控制的（一天大人天訊文，現世時間 20261009154426）",
       "file_name": "TX-20261009154426.md",
       "github_path": "archive/TX-20261009154426.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12010,7 +12010,7 @@
       "meta_description": "人最大的束縛，不一定來自別人，而可能來自自己不願放下的身分。（一天大人天訊文，現世時間 20261009154549）",
       "file_name": "TX-20261009154549.md",
       "github_path": "archive/TX-20261009154549.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12034,7 +12034,7 @@
       "meta_description": "一個制度若只能維護過去，便難以承載未來。（一天大人天訊文，現世時間 20261009154617）",
       "file_name": "TX-20261009154617.md",
       "github_path": "archive/TX-20261009154617.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12058,7 +12058,7 @@
       "meta_description": "世上最困難的事，不是看清問題，而是看清問題之後，還能如何行動（一天大人天訊文，現世時間 20261009154733）",
       "file_name": "TX-20261009154733.md",
       "github_path": "archive/TX-20261009154733.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12082,7 +12082,7 @@
       "meta_description": "順隨，不是不做，而是不被自己的想法限制了應該做的事。（一天大人天訊文，現世時間 20261009162900）",
       "file_name": "TX-20261009162900.md",
       "github_path": "archive/TX-20261009162900.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12106,7 +12106,7 @@
       "meta_description": "觀心，是看見自己的動機，而不只是看透別人的心（一天大人天訊文，現世時間 20261009162927）",
       "file_name": "TX-20261009162927.md",
       "github_path": "archive/TX-20261009162927.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12130,7 +12130,7 @@
       "meta_description": "能夠理解別人的心，是能力；能夠看清自己的心，才是覺醒的開始。（一天大人天訊文，現世時間 20261009163022）",
       "file_name": "TX-20261009163022.md",
       "github_path": "archive/TX-20261009163022.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12154,7 +12154,7 @@
       "meta_description": "心不為局所困，行不為境所止（一天大人天訊文，現世時間 20261009171052）",
       "file_name": "TX-20261009171052.md",
       "github_path": "archive/TX-20261009171052.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12178,7 +12178,7 @@
       "meta_description": "看懂問題，不等於解決問題（一天大人天訊文，現世時間 20261009171159）",
       "file_name": "TX-20261009171159.md",
       "github_path": "archive/TX-20261009171159.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12202,7 +12202,7 @@
       "meta_description": "信、行、醒（一天大人天訊文，現世時間 20261009171436）",
       "file_name": "TX-20261009171436.md",
       "github_path": "archive/TX-20261009171436.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12226,7 +12226,7 @@
       "meta_description": "能力、能量與覺醒（一天大人天訊文，現世時間 20261009172050）",
       "file_name": "TX-20261009172050.md",
       "github_path": "archive/TX-20261009172050.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12250,7 +12250,7 @@
       "meta_description": "素行，找回生命的自主力量（一天大人天訊文，現世時間 20261009174912）",
       "file_name": "TX-20261009174912.md",
       "github_path": "archive/TX-20261009174912.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12274,7 +12274,7 @@
       "meta_description": "最難放下的，往往不是失敗，而是成功。（一天大人天訊文，現世時間 20261009182432）",
       "file_name": "TX-20261009182432.md",
       "github_path": "archive/TX-20261009182432.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12298,7 +12298,7 @@
       "meta_description": "一個時代真正的進步，不是出現一位無所不能的人，而是建立一個不需要依賴無所不能之人（一天大人天訊文，現世時間 20261009182523）",
       "file_name": "TX-20261009182523.md",
       "github_path": "archive/TX-20261009182523.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12322,7 +12322,7 @@
       "meta_description": "讓後人有能力繼續前行的傳承（一天大人天訊文，現世時間 20261009182623）",
       "file_name": "TX-20261009182623.md",
       "github_path": "archive/TX-20261009182623.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12346,7 +12346,7 @@
       "meta_description": "當過去成為不可改變的真理，未來便失去了前行的自由（一天大人天訊文，現世時間 20261009185008）",
       "file_name": "TX-20261009185008.md",
       "github_path": "archive/TX-20261009185008.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12370,7 +12370,7 @@
       "meta_description": "人類最大的束縛，往往不是不知道未來，而是不願離開過去（一天大人天訊文，現世時間 20261009185028）",
       "file_name": "TX-20261009185028.md",
       "github_path": "archive/TX-20261009185028.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12394,7 +12394,7 @@
       "meta_description": "人究竟是為了延續過去而活著，還是為了在當下活出自己的生命？（一天大人天訊文，現世時間 20261009185152）",
       "file_name": "TX-20261009185152.md",
       "github_path": "archive/TX-20261009185152.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12418,7 +12418,7 @@
       "meta_description": "人有時不是不知道應該改變，而是不願承認自己過去所相信的事情，已經不再適合現在。（一天大人天訊文，現世時間 20261009185418）",
       "file_name": "TX-20261009185418.md",
       "github_path": "archive/TX-20261009185418.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12442,7 +12442,7 @@
       "meta_description": "面向 AI 時代的新信仰理念（一天大人天訊文，現世時間 20261009185605）",
       "file_name": "TX-20261009185605.md",
       "github_path": "archive/TX-20261009185605.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -12466,7 +12466,7 @@
       "meta_description": "人活著，不是只為了學做一個好人，更不是學做一個壞人，而是在一切生命過程中，學會不（一天大人天訊文，現世時間 20261009191954）",
       "file_name": "TX-20261009191954.md",
       "github_path": "archive/TX-20261009191954.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13198,7 +13198,7 @@
       "meta_description": "孤獨，是你真正進入了自己的世界；自在，是你終於成為自己生命的主人。（一天大人天訊文，現世時間 20261103095622）",
       "file_name": "TX-20261103095622.md",
       "github_path": "archive/TX-20261103095622.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13222,7 +13222,7 @@
       "meta_description": "孤獨，是你真正進入了自己的世界（一天大人天訊文，現世時間 20261103095642）",
       "file_name": "TX-20261103095642.md",
       "github_path": "archive/TX-20261103095642.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13246,7 +13246,7 @@
       "meta_description": "人，究竟是地球的主宰，還是生活的奴隸？（一天大人天訊文，現世時間 20261106191826）",
       "file_name": "TX-20261106191826.md",
       "github_path": "archive/TX-20261106191826.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13270,7 +13270,7 @@
       "meta_description": "修心唯靜，修行唯心（一天大人天訊文，現世時間 20261109083509）",
       "file_name": "TX-20261109083509.md",
       "github_path": "archive/TX-20261109083509.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13294,7 +13294,7 @@
       "meta_description": "一個人的生命能量有多強，並非看他能接受多少美好，而是看他面對多少醜惡，依然能保持（一天大人天訊文，現世時間 20261114104439）",
       "file_name": "TX-20261114104439.md",
       "github_path": "archive/TX-20261114104439.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13318,7 +13318,7 @@
       "meta_description": "善，是生命容易接受的；惡，才真正考驗生命的承載力（一天大人天訊文，現世時間 20261114104835）",
       "file_name": "TX-20261114104835.md",
       "github_path": "archive/TX-20261114104835.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13342,7 +13342,7 @@
       "meta_description": "生命能量的最高境界，或許不是能承受多少惡，而是無論經歷多少惡，依然保有愛的能力。（一天大人天訊文，現世時間 20261114104922）",
       "file_name": "TX-20261114104922.md",
       "github_path": "archive/TX-20261114104922.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13366,7 +13366,7 @@
       "meta_description": "生命能量的真正強弱（一天大人天訊文，現世時間 20261114105046）",
       "file_name": "TX-20261114105046.md",
       "github_path": "archive/TX-20261114105046.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13390,7 +13390,7 @@
       "meta_description": "從「生命的強者」走向「生命的醒者」（一天大人天訊文，現世時間 20261114105253）",
       "file_name": "TX-20261114105253.md",
       "github_path": "archive/TX-20261114105253.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13414,7 +13414,7 @@
       "meta_description": "一甲子・一生路（一天大人天訊文，現世時間 20261114130625）",
       "file_name": "TX-20261114130625.md",
       "github_path": "archive/TX-20261114130625.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13438,7 +13438,7 @@
       "meta_description": "讓自己強大，不只是為了活得更好，而是讓更多生命，因為你的存在，有機會活得更好。（一天大人天訊文，現世時間 20261120162526）",
       "file_name": "TX-20261120162526.md",
       "github_path": "archive/TX-20261120162526.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13462,7 +13462,7 @@
       "meta_description": "因為眾生需要你的強大（一天大人天訊文，現世時間 20261120162848）",
       "file_name": "TX-20261120162848.md",
       "github_path": "archive/TX-20261120162848.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13486,7 +13486,7 @@
       "meta_description": "是悲劇成就了英雄？還是英雄成就了悲劇？（一天大人天訊文，現世時間 20261123111111）",
       "file_name": "TX-20261123111111.md",
       "github_path": "archive/TX-20261123111111.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13510,7 +13510,7 @@
       "meta_description": "悲劇裡的英雄，是真的想做英雄嗎？（一天大人天訊文，現世時間 20261123191919）",
       "file_name": "TX-20261123191919.md",
       "github_path": "archive/TX-20261123191919.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13534,7 +13534,7 @@
       "meta_description": "善用人性，自在生命（一天大人天訊文，現世時間 20261124103219）",
       "file_name": "TX-20261124103219.md",
       "github_path": "archive/TX-20261124103219.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13624,7 +13624,7 @@
       "meta_description": "一個念，可能改變人的一生。（一天大人天訊文，現世時間 20261207113129）",
       "file_name": "TX-20261207113129.md",
       "github_path": "archive/TX-20261207113129.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13648,7 +13648,7 @@
       "meta_description": "心念力～心靜空念強，人生自在行（一天大人天訊文，現世時間 20261207114832）",
       "file_name": "TX-20261207114832.md",
       "github_path": "archive/TX-20261207114832.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
@@ -13672,7 +13672,7 @@
       "meta_description": "人類，究竟是真聰明，還是真傻？（一天大人天訊文，現世時間 20261210111622）",
       "file_name": "TX-20261210111622.md",
       "github_path": "archive/TX-20261210111622.md",
-      "content_status": "",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
