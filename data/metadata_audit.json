@@ -1,15 +1,15 @@
 {
   "schema_name": "suxing_metadata_audit",
   "version": "1.1",
-  "generated_at": "2026-12-08T01:58:38.200463",
-  "total_missing_items": 506,
+  "generated_at": "2026-12-14T13:29:40.295216",
+  "total_missing_items": 508,
   "missing_field_counts": {
-    "editor_intro": 437,
-    "open_question": 436,
-    "related_ids": 437,
+    "editor_intro": 439,
+    "open_question": 438,
+    "related_ids": 438,
     "keywords": 42,
     "meta_description": 42,
-    "og_image": 506,
+    "og_image": 508,
     "published_platforms": 106
   },
   "checked_fields": [
@@ -4163,6 +4163,19 @@
       ]
     },
     {
+      "tx_id": "TX-20261214104848",
+      "subject": "人看到什麼？是心決定的",
+      "category": "短偈金句",
+      "show_time": "2026-12-14T10:48:48+08:00",
+      "file": "archive/TX-20261214104848.md",
+      "missing_fields": [
+        "editor_intro",
+        "open_question",
+        "related_ids",
+        "og_image"
+      ]
+    },
+    {
       "tx_id": "TX-20260318101757",
       "subject": "讓我們再一次聽見，世界的聲音；",
       "category": "眾生與守地",
@@ -4860,6 +4873,18 @@
         "editor_intro",
         "open_question",
         "related_ids",
+        "og_image"
+      ]
+    },
+    {
+      "tx_id": "TX-20261214105113",
+      "subject": "人看到什麼？是心決定的",
+      "category": "修行與覺醒",
+      "show_time": "2026-12-14T10:51:13+08:00",
+      "file": "archive/TX-20261214105113.md",
+      "missing_fields": [
+        "editor_intro",
+        "open_question",
         "og_image"
       ]
     },
