@@ -1,9 +1,9 @@
 {
   "schema_name": "suxing_tx_index",
   "version": "1.0",
-  "generated_at": "2026-12-08T01:58:38.140094",
+  "generated_at": "2026-12-14T13:03:42.345239",
   "source": "archive/*.md",
-  "total_count": 506,
+  "total_count": 508,
   "items": [
     {
       "tx_id": "TX-20260104111331",
@@ -12689,6 +12689,66 @@
       "file_name": "TX-20261204152148.md",
       "github_path": "archive/TX-20261204152148.md",
       "content_status": "published",
+      "visibility": "public",
+      "topic_family": "",
+      "semantic_cluster": []
+    },
+    {
+      "tx_id": "TX-20261214104848",
+      "subject": "人看到什麼？是心決定的",
+      "show_time": "2026-12-14T10:48:48+08:00",
+      "category": "短偈金句",
+      "tags": [
+        "一天大人",
+        "太素天尊",
+        "一天大人語錄",
+        "素行",
+        "觀心"
+      ],
+      "keywords": [
+        "人看到什麼？是心決定的",
+        "心如明鏡",
+        "觀心"
+      ],
+      "publish_status": "待發布",
+      "related_ids": [],
+      "meta_description": "一天大人語錄：「人看到什麼？是心決定的。」一句話點出觀心的根本——眼見的是外相，心見的是境界。",
+      "file_name": "TX-20261214104848.md",
+      "github_path": "archive/TX-20261214104848.md",
+      "content_status": "publish_ready",
+      "visibility": "public",
+      "topic_family": "",
+      "semantic_cluster": []
+    },
+    {
+      "tx_id": "TX-20261214105113",
+      "subject": "人看到什麼？是心決定的",
+      "show_time": "2026-12-14T10:51:13+08:00",
+      "category": "修行與覺醒",
+      "tags": [
+        "一天大人",
+        "太素天尊",
+        "天訊文",
+        "素行",
+        "觀心",
+        "心如明鏡",
+        "修行",
+        "認知"
+      ],
+      "keywords": [
+        "人看到什麼？是心決定的",
+        "心如明鏡，映而不應",
+        "眼見的是外相，心見的是境界",
+        "修心的目的"
+      ],
+      "publish_status": "待發布",
+      "related_ids": [
+        "TX-20261214104848"
+      ],
+      "meta_description": "一天大人天訊文〈人看到什麼？是心決定的〉：眼見的是外相，心見的是境界。修心不是只看見美好，而是能如實看見一切——心如明鏡，映而不應。",
+      "file_name": "TX-20261214105113.md",
+      "github_path": "archive/TX-20261214105113.md",
+      "content_status": "publish_ready",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
