@@ -1,7 +1,7 @@
 {
   "schema_name": "suxing_tx_index",
   "version": "1.0",
-  "generated_at": "2026-12-19T05:47:33.946396",
+  "generated_at": "2026-12-19T07:54:42.199867",
   "source": "archive/*.md",
   "total_count": 550,
   "items": [
@@ -13694,7 +13694,7 @@
         "心如明鏡",
         "觀心"
       ],
-      "publish_status": "待發布",
+      "publish_status": "已發布（官網）",
       "related_ids": [],
       "meta_description": "一天大人語錄：「人看到什麼？是心決定的。」一句話點出觀心的根本——眼見的是外相，心見的是境界。",
       "file_name": "TX-20261214104848.md",
@@ -13725,7 +13725,7 @@
         "眼見的是外相，心見的是境界",
         "修心的目的"
       ],
-      "publish_status": "待發布",
+      "publish_status": "已發布（官網）",
       "related_ids": [
         "TX-20261214104848"
       ],
