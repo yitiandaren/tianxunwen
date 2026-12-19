@@ -1,9 +1,9 @@
 {
   "schema_name": "suxing_tx_index",
   "version": "1.0",
-  "generated_at": "2026-12-14T14:06:57.533363",
+  "generated_at": "2026-12-19T04:55:50.697480",
   "source": "archive/*.md",
-  "total_count": 549,
+  "total_count": 550,
   "items": [
     {
       "tx_id": "TX-20260104111331",
@@ -13733,6 +13733,33 @@
       "file_name": "TX-20261214105113.md",
       "github_path": "archive/TX-20261214105113.md",
       "content_status": "publish_ready",
+      "visibility": "public",
+      "topic_family": "",
+      "semantic_cluster": []
+    },
+    {
+      "tx_id": "TX-20261219095525",
+      "subject": "事情已經過去了，為什麼人還留在其中？",
+      "show_time": "2026-12-19T09:55:25+08:00",
+      "category": "短偈金句",
+      "tags": [
+        "一天大人",
+        "太素天尊",
+        "一天大人語錄",
+        "素行",
+        "觀心"
+      ],
+      "keywords": [
+        "事情已經過去了，為什麼人還留在其中？",
+        "真正經歷一件事情的時間，有時並不長",
+        "讓這件事情持續影響生命的時間，卻可能十分漫長"
+      ],
+      "publish_status": "已發布（官網）",
+      "related_ids": [],
+      "meta_description": "一天大人語錄：「事情已經過去了，為什麼人還留在其中？」（現世時間 20261219095525）",
+      "file_name": "TX-20261219095525.md",
+      "github_path": "archive/TX-20261219095525.md",
+      "content_status": "published",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
