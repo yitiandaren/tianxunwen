@@ -1,15 +1,15 @@
 {
   "schema_name": "suxing_metadata_audit",
   "version": "1.1",
-  "generated_at": "2026-12-25T21:25:27.654980",
-  "total_missing_items": 554,
+  "generated_at": "2026-12-31T14:14:24.954177",
+  "total_missing_items": 555,
   "missing_field_counts": {
-    "editor_intro": 485,
-    "open_question": 484,
+    "editor_intro": 486,
+    "open_question": 485,
     "related_ids": 480,
     "keywords": 42,
     "meta_description": 42,
-    "og_image": 554,
+    "og_image": 555,
     "published_platforms": 106
   },
   "checked_fields": [
@@ -1324,6 +1324,18 @@
         "editor_intro",
         "open_question",
         "related_ids",
+        "og_image"
+      ]
+    },
+    {
+      "tx_id": "TX-20261207154505",
+      "subject": "2027・太素化生｜一天大人給所有素行者的一封開年生活建議信",
+      "category": "P04｜素行生活與生活需求",
+      "show_time": "2026-12-07T15:45:05+08:00",
+      "file": "archive/TX-20261207154505.md",
+      "missing_fields": [
+        "editor_intro",
+        "open_question",
         "og_image"
       ]
     },

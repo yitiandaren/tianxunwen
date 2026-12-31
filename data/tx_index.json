@@ -1,9 +1,9 @@
 {
   "schema_name": "suxing_tx_index",
   "version": "1.0",
-  "generated_at": "2026-12-25T21:25:27.593125",
+  "generated_at": "2026-12-31T14:14:24.892002",
   "source": "archive/*.md",
-  "total_count": 554,
+  "total_count": 555,
   "items": [
     {
       "tx_id": "TX-20260104111331",
@@ -13649,6 +13649,50 @@
       "file_name": "TX-20261207114832.md",
       "github_path": "archive/TX-20261207114832.md",
       "content_status": "published",
+      "visibility": "public",
+      "topic_family": "",
+      "semantic_cluster": []
+    },
+    {
+      "tx_id": "TX-20261207154505",
+      "subject": "2027・太素化生｜一天大人給所有素行者的一封開年生活建議信",
+      "show_time": "2026-12-07T15:45:05+08:00",
+      "category": "P04｜素行生活與生活需求",
+      "tags": [
+        "一天大人",
+        "太素天尊",
+        "天訊文",
+        "太素化生",
+        "2027",
+        "AI時代",
+        "化不安為力量",
+        "化知識為智慧",
+        "財富自主",
+        "健康",
+        "愛自己",
+        "愛地球",
+        "愛眾生",
+        "靜定",
+        "簡單",
+        "觀心",
+        "順隨"
+      ],
+      "keywords": [
+        "2027・太素化生",
+        "化不安為力量，生內心的安定",
+        "化知識為智慧，生獨立判斷的能力",
+        "把效率交給工具，把判斷留給自己",
+        "放大生命能量，降低生活需求"
+      ],
+      "publish_status": "已發布（官網）",
+      "related_ids": [
+        "TX-20261201110613",
+        "TX-20261222102752"
+      ],
+      "meta_description": "一天大人給所有素行者的一封 2027 開年生活建議信〈太素化生〉：以「化」與「生」兩字，給予六個生活方向：化不安為力量、化知識為智慧、化經濟變動為契機、化生活的消耗為生命的養分、化人際的依賴為真心的愛、化個人的強大為眾生的力量。讓 AI 放大人的能力，讓素行引導能力的方向。",
+      "file_name": "TX-20261207154505.md",
+      "github_path": "archive/TX-20261207154505.md",
+      "content_status": "publish_ready",
       "visibility": "public",
       "topic_family": "",
       "semantic_cluster": []
